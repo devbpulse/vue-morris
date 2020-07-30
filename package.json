@@ -16,8 +16,8 @@
   },
   "bugs": "https://github.com/bbonnin/vue-morris/issues",
   "scripts": {
-    "dev": "cross-env NODE_ENV=development webpack-dev-server --content-base ./examples --open --inline --hot --colors --config build/webpack.dev.conf.js",
-    "build": "cross-env NODE_ENV=production webpack --progress --hide-modules --colors --config build/webpack.build.conf.js"
+    "dev": "node init && cross-env NODE_ENV=development webpack-dev-server --content-base ./examples --open --inline --hot --colors --config build/webpack.dev.conf.js",
+    "build": "node init && cross-env NODE_ENV=production webpack --progress --hide-modules --colors --config build/webpack.build.conf.js"
   },
   "dependencies": {
     "babel-runtime": "^6.0.0",
